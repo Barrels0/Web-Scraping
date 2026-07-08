@@ -1,7 +1,7 @@
 # 🕷️ Web Scraper - Tech News
 
 <p align="center">
-  <a href="COLE_O_SEU_LINK_DO_STREAMLIT_AQUI" target="_blank">
+  <a href="https://webscarpingnickolas.streamlit.app/" target="_blank">
     <img src="https://img.shields.io/badge/🔴_ACESSAR_PROJETO_ONLINE-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Acessar Projeto Online">
   </a>
 </p>
